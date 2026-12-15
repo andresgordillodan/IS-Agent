@@ -1,0 +1,8 @@
+streamlit
+ollama
+python-dotenv
+pandas
+sqlalchemy
+plotly
+pydantic
+pytest
